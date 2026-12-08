@@ -166,7 +166,7 @@
         "symfony/twig-bundle": "^5.4.45",
         "symfony/validator": "^5.4.57",
         "symfony/webpack-encore-bundle": "^2.4.3",
-        "tecnickcom/tcpdf": "^6.11.3",
+        "tecnickcom/tcpdf": "^7.0.28",
         "twig/extra-bundle": "^3.31",
         "twig/string-extra": "^3.24",
         "twig/twig": "^3.31.1",
